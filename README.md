@@ -18,3 +18,12 @@ then open http://localhost:3000.
 ## Publishing
 Push to GitHub and enable GitHub Pages (Settings → Pages → deploy from the main branch).
 For a custom domain, add a `CNAME` file containing the domain.
+
+## Review copy (for comments)
+`docs/` is a review build: draft banner, not indexed by search engines, and hidden sections shown with a
+"Hidden at launch" tag. It is published at https://prithamram.github.io/yale-medical-ai-2027-preview/.
+After editing the top-level files, rebuild and push:
+```
+python3 tools/build-review.py
+git add -A && git commit -m "Update review copy" && git push
+```
