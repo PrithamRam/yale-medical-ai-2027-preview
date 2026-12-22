@@ -141,3 +141,6 @@ vite.config.ts.timestamp-*
 .DS_Store
 # Review PDFs (shared separately)
 *.pdf
+
+# Review copy is built by GitHub Actions (.github/workflows/pages.yml)
+docs/
